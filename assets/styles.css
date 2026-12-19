@@ -1,0 +1,220 @@
+/* ==========================================================================
+   AgentOS — AI Orchestration Workspace (Sleek Dark Theme)
+   ========================================================================== */
+
+:root {
+    --bg-main: #0B0D14;
+    --bg-sidebar: #0E111A;
+    --bg-card: #131622;
+    --bg-card-hover: #171B29;
+    --border-subtle: #222738;
+    --accent-purple: #7C5CFF;
+    --accent-purple-soft: rgba(124, 92, 255, 0.14);
+    --text-primary: #F1F5F9;
+    --text-secondary: #94A3B8;
+    --success: #10B981;
+    --info: #38BDF8;
+    --warning: #F59E0B;
+    --danger: #EF4444;
+}
+
+.stApp {
+    background-color: var(--bg-main);
+    color: var(--text-primary);
+    font-family: "Inter", "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+    background-color: var(--bg-sidebar);
+    border-right: 1px solid var(--border-subtle);
+}
+
+/* Cards */
+.aos-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: 12px;
+    padding: 1rem 1.15rem;
+    margin-bottom: 0.75rem;
+    transition: border-color 0.18s ease, background-color 0.18s ease;
+}
+
+.aos-card:hover {
+    border-color: rgba(124, 92, 255, 0.45);
+    background: var(--bg-card-hover);
+}
+
+.aos-card-featured {
+    background: linear-gradient(135deg, rgba(124, 92, 255, 0.22) 0%, rgba(19, 22, 34, 0.95) 100%);
+    border: 1px solid rgba(124, 92, 255, 0.45);
+    border-radius: 12px;
+    padding: 1rem 1.15rem;
+    margin-bottom: 0.85rem;
+}
+
+.aos-kpi-label {
+    font-size: 0.82rem;
+    color: var(--text-secondary);
+    font-weight: 500;
+}
+
+.aos-kpi-value {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    line-height: 1.2;
+    margin-top: 0.35rem;
+}
+
+.aos-kpi-sub {
+    font-size: 0.78rem;
+    color: var(--success);
+    font-weight: 500;
+}
+
+/* Badges */
+.aos-badge {
+    display: inline-block;
+    padding: 0.16rem 0.55rem;
+    border-radius: 999px;
+    font-size: 0.72rem;
+    font-weight: 600;
+    line-height: 1.3;
+}
+
+.aos-badge-completed, .aos-badge-ready, .aos-badge-online {
+    background: rgba(16, 185, 129, 0.14);
+    color: #34D399;
+    border: 1px solid rgba(16, 185, 129, 0.32);
+}
+
+.aos-badge-running {
+    background: rgba(56, 189, 248, 0.14);
+    color: #38BDF8;
+    border: 1px solid rgba(56, 189, 248, 0.32);
+}
+
+.aos-badge-waiting_approval, .aos-badge-pending {
+    background: rgba(245, 158, 11, 0.14);
+    color: #FBBF24;
+    border: 1px solid rgba(245, 158, 11, 0.32);
+}
+
+.aos-badge-failed, .aos-badge-rejected, .aos-badge-offline {
+    background: rgba(239, 68, 68, 0.14);
+    color: #F87171;
+    border: 1px solid rgba(239, 68, 68, 0.32);
+}
+
+.aos-badge-idle {
+    background: rgba(148, 163, 184, 0.12);
+    color: #CBD5E1;
+    border: 1px solid rgba(148, 163, 184, 0.25);
+}
+
+/* Category Pills */
+.aos-pill {
+    display: inline-block;
+    padding: 0.15rem 0.55rem;
+    border-radius: 6px;
+    font-size: 0.73rem;
+    font-weight: 500;
+    background: rgba(124, 92, 255, 0.15);
+    color: #A78BFA;
+    border: 1px solid rgba(124, 92, 255, 0.28);
+}
+
+/* Table */
+.aos-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.85rem;
+}
+
+.aos-table th {
+    text-align: left;
+    color: var(--text-secondary);
+    font-weight: 500;
+    font-size: 0.78rem;
+    padding: 0.65rem 0.75rem;
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+.aos-table td {
+    padding: 0.7rem 0.75rem;
+    border-bottom: 1px solid rgba(34, 39, 56, 0.6);
+    color: var(--text-primary);
+}
+
+.aos-table tr:last-child td {
+    border-bottom: none;
+}
+
+/* Page Header */
+.aos-page-header {
+    margin-bottom: 1.15rem;
+    padding-bottom: 0.85rem;
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+.aos-page-eyebrow {
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--text-secondary);
+    margin-bottom: 0.25rem;
+}
+
+.aos-page-title {
+    font-size: 1.65rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin: 0;
+    letter-spacing: -0.02em;
+}
+
+.aos-page-sub {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    margin: 0.25rem 0 0 0;
+}
+
+/* Buttons & Inputs */
+.stButton > button {
+    border-radius: 8px;
+    font-weight: 600;
+    border: 1px solid var(--border-subtle);
+    background-color: var(--bg-card);
+    color: var(--text-primary);
+}
+
+.stButton > button:hover {
+    border-color: var(--accent-purple);
+    color: #FFFFFF;
+}
+
+.stButton > button[kind="primary"] {
+    background: linear-gradient(135deg, #7C5CFF 0%, #5B3DF5 100%);
+    border: 1px solid #8B70FF;
+    color: #FFFFFF;
+}
+
+.stButton > button[kind="primary"]:hover {
+    box-shadow: 0 0 14px rgba(124, 92, 255, 0.35);
+}
+
+div[data-baseweb="input"] > div,
+div[data-baseweb="textarea"] > div,
+div[data-baseweb="select"] > div {
+    background-color: var(--bg-sidebar) !important;
+    border-color: var(--border-subtle) !important;
+    border-radius: 8px !important;
+}
+
+div[data-testid="stExpander"] {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: 10px;
+}
